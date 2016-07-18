@@ -19,4 +19,4 @@
    “ 多态 ” 意味着一个操作符(如 + )的意义取决于被操作的对象。这将变成使用好 Python 的关键思想之一(或许可以去掉之一吧):不要把代码限制在特定的类型上,使代码自动适用于多种类型。
 
 ## 迭代
-   如果给定一个list或tuple，我们可以通过for循环来遍历这个list或tuple，这种遍历我们称为迭代（Iteration）。在Python中，迭代是通过for ... in来完成的。
+   如果给定一个list或tuple，我们可以通过for循环来遍历这个list或tuple，这种遍历我们称为迭代（Iteration）。在Python中，迭代是通过for ... in来完成的。默认情况下，dict迭代的是key。如果要迭代value，可以用for value in d.values()，如果要同时迭代key和value，可以用for k, v in d.items()。
