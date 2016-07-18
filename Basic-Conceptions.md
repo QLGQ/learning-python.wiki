@@ -20,3 +20,16 @@
 
 ## 迭代
    如果给定一个list或tuple，我们可以通过for循环来遍历这个list或tuple，这种遍历我们称为迭代（Iteration）。在Python中，迭代是通过for ... in来完成的。默认情况下，dict迭代的是key。如果要迭代value，可以用for value in d.values()，如果要同时迭代key和value，可以用for k, v in d.items()。
+
+## 迭代器
+   可以被next()函数调用并不断返回下一个值的对象称为迭代器：Iterator。
+   可以使用isinstance()判断一个对象是否是Iterator对象。
+   可以使用isinstance()判断一个对象是否是Iterable对象。
+   生成器都是Iterator对象，但list、dict、str虽然是Iterable，却不是Iterator。
+   把list、dict、str等Iterable变成Iterator可以使用iter()函数。
+
+## 生成器
+   在Python中，这种一边循环一边计算的机制，称为生成器：generator。
+   创建生成器的两种方法：
+   1.第一种方法很简单，只要把一个列表生成式的[]改成()，就创建了一个generator。
+   2.定义generator的另一种方法，如果一个函数定义中包含yield关键字，那么这个函数就不再是一个普通函数，而是一个generator。
