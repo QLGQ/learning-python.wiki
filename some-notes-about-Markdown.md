@@ -73,4 +73,6 @@ yield from range(x)
 [Google][1].  
  [1]: http://www.google.com/logo.png  
 
+1. $ J_\alpha(x) = \sum_{m=0}^\infty \frac{(-1)^m}{m! \Gamma (m + \alpha + 1)} {\left({ \frac{x}{2}}\right)}^{2m + \alpha} \text {,行内公式示例} $
+
  
