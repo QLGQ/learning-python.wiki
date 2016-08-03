@@ -19,3 +19,13 @@ map的具体用法没弄清楚，有待继续学习！
 ***
 **这里是粗体**  
 *这里是斜体*  
+`function_name()`
+```python  
+def g(x):
+    yield from range(x, 0, -1)
+yield from range(x)  
+```  
+    def g(x):  
+        yield from range(x, 0, -1)
+    yield from range(x)  
+
