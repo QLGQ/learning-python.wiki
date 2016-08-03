@@ -77,6 +77,8 @@ yield from range(x)
 
 ## 5. LaTex 公式  
 $ 表示行内公式：  
-质能守恒方程可以用一个很简洁的方程式 $ E=mc^2 $ 来表达。
+质能守恒方程可以用一个很简洁的方程式 $ E=mc^2 $ 来表达。  
+<img src="http://chart.googleapis.com/chart?cht=tx&chl=\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" style="border:none;">
+
 
  
