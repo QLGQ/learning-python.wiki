@@ -70,4 +70,9 @@ yield from range(x)
 
 后面的段落  
 $$ x = { -b \pm \sqrt{b^2-4ac} \over 2a}. $$
+
+</b>   
+[Google][1].  
+ [1]: http://www.google.com/logo.png  
+
  
