@@ -73,6 +73,10 @@ yield from range(x)
 [Google][1].  
  [1]: http://www.google.com/logo.png  
 
-1. $ J_\alpha(x) = \sum_{m=0}^\infty \frac{(-1)^m}{m! \Gamma (m + \alpha + 1)} {\left({ \frac{x}{2}}\right)}^{2m + \alpha} \text {,行内公式示例} $
+1. $ J_\alpha(x) = \sum_{m=0}^\infty \frac{(-1)^m}{m! \Gamma (m + \alpha + 1)} {\left({ \frac{x}{2}}\right)}^{2m + \alpha} \text {,行内公式示例} $  
+
+## 5. LaTex 公式  
+$ 表示行内公式：  
+质能守恒方程可以用一个很简洁的方程式 $ E=mc^2 $ 来表达。
 
  
