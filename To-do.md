@@ -39,9 +39,9 @@ yield from range(x)
 ***粗斜体文本*** ___粗斜体文本___  
 文字链接 [链接名称](http://链接网址)  
 网页链接 <http://链接地址>  
-[Google][1].  
+[Google][2].  
 [Yahoo!][yahoo].  
-  [1]: http://www.google.com/
+  [2]: http://www.google.com/
   [yahoo]: http://www.yahoo.com/  
 
 ## 列表嵌套  
