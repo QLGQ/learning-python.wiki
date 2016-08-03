@@ -15,4 +15,7 @@ map的具体用法没弄清楚，有待继续学习！
 #### 插入链接  
 [Baidu](http://baidu.com)  
 #### 插入图片  
-![Mou icon](http://mouapp.com/Mou_128.png)
+![Mou icon](http://mouapp.com/Mou_128.png)  
+
+**这里是粗体**  
+*这里是斜体*
