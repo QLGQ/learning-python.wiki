@@ -5,8 +5,8 @@ Welcom to learning-python Wiki.
 
 ## Python基础篇
 * [Python-基础概念](https://github.com/QLGQ/learning-python/wiki/QLGQ/learning-python1/wikis/python%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5)
-* [Python-function](http://192.168.1.39/QLGQ/learning-python1/wikis/function)
-* [Python-类](http://192.168.1.39/QLGQ/learning-python1/wikis/class)
+* [Python-function](https://github.com/QLGQ/learning-python/wiki/function)
+* [Python-类](https://github.com/QLGQ/learning-python/wiki/class)
 * [Python-built in function](http://192.168.1.39/QLGQ/learning-python1/wikis/built-in-function-in-python)
 * [Python-built in method](http://192.168.1.39/QLGQ/learning-python1/wikis/built-in-function-in-method)
 * [Python-logging](http://192.168.1.39/QLGQ/learning-python1/wikis/logging)
