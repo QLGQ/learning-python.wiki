@@ -8,7 +8,15 @@
 
 面向对象最重要的概念就是类（Class）和实例（Instance），必须牢记类是抽象的模板，比如Student类，而实例是根据类创建出来的一个个具体的“对象”，每个对象都拥有相同的方法，但各自的数据可能不同。
 
-创建实例是通过类名+()实现的。
+创建实例是通过类名+()实现的。  
+
+可以自由地给一个实例变量绑定属性。  
+
+**有了__init__方法，在创建实例的时候，就不能传入空的参数了，**必须传入与__init__方法匹配的参数，但self不需要传，Python解释器自己会把实例变量传进去。  
+
+和普通的函数相比，在类中定义的函数只有一点不同，就是第一个参数永远是实例变量self，并且，调用时，不用传递该参数。除此之外，类的方法和普通函数没有什么区别，所以，你仍然可以用默认参数、可变参数、关键字参数和命名关键字参数。  
+
+要定义一个方法，除了第一个参数是self外，其他和普通函数一样。要调用一个方法，只需要在实例变量上直接调用，除了self不用传递，其他参数正常传入。
 
 ## _init_
 由于类可以起到模板的作用，因此，可以在创建实例的时候，把一些我们认为必须绑定的属性强制填写进去。通过定义一个特殊的__init__方法，在创建实例的时候，就把name，score等属性绑上去。
@@ -39,7 +47,19 @@
 
 继承的第二个好处需要我们对代码做一点改进。
 
-继承的另一个好处：多态。
+继承的另一个好处：多态。  
+
+当我们定义一个class的时候，我们实际上就定义了一种数据类型。我们定义的数据类型和Python自带的数据类型，比如str、list、dict没什么两样。判断一个变量是否是某个类型可以用isinstance()判断：    
+```python
+class Animal(object):
+    def run(self):
+        print('Animal is running...')
+a = list() # a是list类型
+b = Animal() # b是Animal类型
+isinstance(a, list)
+True
+isinstance(b, Animal)
+```
 
 继承可以把父类的所有功能都直接拿过来，这样就不必重零做起，子类只需要新增自己特有的方法，也可以把父类不适合的方法覆盖重写。
 
@@ -47,6 +67,27 @@
 对扩展开放：允许新增Animal子类；
 
 对修改封闭：不需要修改依赖Animal类型的run_twice()等函数。
+
+## 获取对象信息  
+1. 使用type()
+2. 使用isinstance()
+3. 使用dir():  
+如果要获得一个对象的所有属性和方法，可以使用dir()函数，它返回一个包含字符串的list。  
+
+  ```python
+dir('ABC')
+['__add__', '__class__', '__contains__', '__delattr__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getitem__', '__getnewargs__', '__gt__', '__hash__', '__init__', '__iter__', '__le__', '__len__', '__lt__', '__mod__', '__mul__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__rmod__', '__rmul__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', 'capitalize', 'casefold', 'center', 'count', 'encode', 'endswith', 'expandtabs', 'find', 'format', 'format_map', 'index', 'isalnum', 'isalpha', 'isdecimal', 'isdigit', 'isidentifier', 'islower', 'isnumeric', 'isprintable', 'isspace', 'istitle', 'isupper', 'join', 'ljust', 'lower', 'lstrip', 'maketrans', 'partition', 'replace', 'rfind', 'rindex', 'rjust', 'rpartition', 'rsplit', 'rstrip', 'split', 'splitlines', 'startswith', 'strip', 'swapcase', 'title', 'translate', 'upper', 'zfill']
+```  
+类似__xxx__的属性和方法在Python中都是有特殊用途的，比如__len__方法返回长度。在Python中，如果你调用len()函数试图获取一个对象的长度，实际上，在len()函数内部，它自动去调用该对象的__len__()方法，所以，下面的代码是等价的：   
+ 
+```python
+>>> len('ABC')
+3
+>>> 'ABC'.__len__()
+3
+```  
+仅仅把属性和方法列出来是不够的，配合getattr()、setattr()以及hasattr()，我们可以直接操作一个对象的状态。
+
 
 ## 使用__slots__
 如果我们想要限制实例的属性怎么办？比如，只允许对Student实例添加name和age属性。
@@ -57,3 +98,9 @@
 ## 多重继承
 在设计类的继承关系时，通常，主线都是单一继承下来的；但是，如果需要“混入”额外的功能，通过多重继承就可以实现，这种设计通常称之为MixIn。MixIn的目的就是给一个类增加多个功能，这样，在设计类的时候，我们优先考虑通过多重继承来组合多个MixIn的功能，而不是设计多层次的复杂的继承关系。这样一来，我们不需要复杂而庞大的继承链，只要选择组合不同的类的功能，就可以快速构造出所需的子类。
 
+## 面向对象编程
+面向对象编程——Object Oriented Programming，简称OOP，是一种程序设计思想。OOP把对象作为程序的基本单元，`一个对象包含了数据和操作数据的函数。`   
+**1. 面向过程：**  
+面向过程的程序设计把计算机程序视为`一系列的命令集合`，即一组函数的顺序执行。为了简化程序设计，面向过程把函数继续切分为子函数，即把大块函数通过切割成小块函数来降低系统的复杂度。  
+**2. 面向对象：**  
+面向对象的程序设计把计算机程序视为`一组对象的集合`，而每个对象都可以接收其他对象发过来的消息，并处理这些消息，计算机程序的执行就是一系列消息在各个对象之间传递。
