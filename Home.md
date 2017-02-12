@@ -4,7 +4,7 @@ Welcom to learning-python Wiki.
 本文档主要是Python学习过程中的相关笔记
 
 ## Python基础篇
-* [Python-基础概念](http://192.168.1.39/QLGQ/learning-python1/wikis/python%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5)
+* [Python-基础概念](https://github.com/QLGQ/learning-python/wiki/QLGQ/learning-python1/wikis/python%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5)
 * [Python-function](http://192.168.1.39/QLGQ/learning-python1/wikis/function)
 * [Python-类](http://192.168.1.39/QLGQ/learning-python1/wikis/class)
 * [Python-built in function](http://192.168.1.39/QLGQ/learning-python1/wikis/built-in-function-in-python)
