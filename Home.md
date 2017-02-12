@@ -7,12 +7,12 @@ Welcom to learning-python Wiki.
 * [Python-基础概念](https://github.com/QLGQ/learning-python/wiki/QLGQ/learning-python1/wikis/python%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5)
 * [Python-function](https://github.com/QLGQ/learning-python/wiki/function)
 * [Python-类](https://github.com/QLGQ/learning-python/wiki/class)
-* [Python-built in function](http://192.168.1.39/QLGQ/learning-python1/wikis/built-in-function-in-python)
-* [Python-built in method](http://192.168.1.39/QLGQ/learning-python1/wikis/built-in-function-in-method)
-* [Python-logging](http://192.168.1.39/QLGQ/learning-python1/wikis/logging)
-* [Python-date and time](http://192.168.1.39/QLGQ/learning-python1/wikis/python-date-and-time)
-* [Python-bugs and debugs](http://192.168.1.39/QLGQ/learning-python1/wikis/bugs-&-debugs)
-* [Python-test](http://192.168.1.39/QLGQ/learning-python1/wikis/test)
+* [Python-built in function](https://github.com/QLGQ/learning-python/wiki/built-in-function-in-python)
+* [Python-built in method](https://github.com/QLGQ/learning-python/wiki/built-in-function-in-method)
+* [Python-logging](https://github.com/QLGQ/learning-python/wiki/logging)
+* [Python-date and time](https://github.com/QLGQ/learning-python/wiki/python-date-and-time)
+* [Python-bugs and debugs](https://github.com/QLGQ/learning-python/wiki/bugs-&-debugs)
+* [Python-test](https://github.com/QLGQ/learning-python/wiki/test)
 
 ## Python进阶篇
 * [Core Python](core-python)
