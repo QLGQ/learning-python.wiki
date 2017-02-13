@@ -43,7 +43,7 @@ Welcom to learning-python Wiki.
 * [saml](saml)
 * [xml](xml)
 * [xml schema](xml schema)
-* [xml and w3c](/xml-&-w3c)
+* [xml and w3c](xml-&-w3c)
 * [json api](json api)
 * [json数据解析](json数据解析)
 * [numpy](numpy)
