@@ -15,7 +15,7 @@ grep [options]... PATTERN [FILE]...
 * -v：查找不包含匹配项的行
 * -n：打印包含匹配项的行和行号
 
-## ps命令操作
+## ps(process status)命令操作
 
 ### 作用
 要对进程进行监测和控制,首先必须要了解当前进程的情况,也就是需要查看当前进程,而ps命令就是最基本同时也是非常强大的进程查看命令.使用该命令可以确定有哪些进程正在运行和运行的状态、进程是否结束、进程有没有僵尸、哪些进程占用了过多的资源等等.总之大部分信息都是可以通过执行该命令得到的.  
@@ -31,6 +31,22 @@ grep [options]... PATTERN [FILE]...
 * -f：做一个更为完整的输出。
 
 > 由于ps能够支持的系统类型相当的多，所以它的参数多得离谱，而且有没有加上“-”差很多，详细的用法参考man ps。
+
+## ps aux|grep xxx详解
+如果直接用ps命令，会显示所有进程的状态，通常结合grep命令查看某进程的状态。  
+
+使用示例：  
+[root@node20 updateDB]# ps aux|grep ./update_stock
+root 14232 0.0 0.0 5928 724 pts/1 S+ 18:16 0:00 grep ./update_stock
+root 25021 0.0 0.0 3056 816 ? S Apr12 0:03 ./update_stock
+
+**ps aux输出格式：**  
+USER PID %CPU %MEM VSZ RSS TTY STAT START TIME COMMAND
+
+格式说明：
+USER：进程拥有者
+PID：pid
+
 
 ## tar命令操作
 目前Linux下最常见的压缩包格式自然非.tar.gz莫属，但由于bzip2强大的压缩比率，目前.tar.bz2愈发有取代之势。还有单纯的.tar格式也很常见。它们目前的操作都主要是由tar程序配合gzip/bzip2来完成的。
