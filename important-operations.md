@@ -47,3 +47,6 @@ sudo nginx  -s stop
         f.write(content)
         f.close()
         ```
+
+10. 查看当前终端机下某进程的状态：  
+ps -aux | grep uwsgi
