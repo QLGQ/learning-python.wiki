@@ -43,10 +43,25 @@ root 25021 0.0 0.0 3056 816 ? S Apr12 0:03 ./update_stock
 **ps aux输出格式：**  
 USER PID %CPU %MEM VSZ RSS TTY STAT START TIME COMMAND
 
-格式说明：
-USER：进程拥有者
-PID：pid
+格式说明：  
+USER：进程拥有者  
+PID：pid  
+%CPU：占用的CPU使用率  
+%MEM：占用的记忆体使用率  
+VSZ：占用的虚拟记忆体大小  
+RSS：占用的记忆体大小
+TTY：终端的次要装置号码(minor device number of tty)  
 
+STAT：该进程的状态，linux的进程有5种状态  
+D 不可中断 uninterruptible sleep(usually IO)  
+R 运行 runnable(on run queue)
+S 中断 sleeping
+T 停止 traced or stopped  
+Z 僵死 a defunct ("zombie") process  
+
+START：进程开始时间
+TIME：执行的时间
+COMMAND：所执行的命令
 
 ## tar命令操作
 目前Linux下最常见的压缩包格式自然非.tar.gz莫属，但由于bzip2强大的压缩比率，目前.tar.bz2愈发有取代之势。还有单纯的.tar格式也很常见。它们目前的操作都主要是由tar程序配合gzip/bzip2来完成的。
