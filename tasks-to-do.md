@@ -9,5 +9,16 @@
 9. 协议，okta log， apis。
 10. csv。
 11. sublime函数跳转。
-12. Recite  
-okta密码:wqWQ12345678。
+12. Recite  okta密码:wqWQ12345678。
+13. 查看以下命令使用方法  
+    * sudo supervisorctl status
+    * sudo /etc/init.d/supervisor restart
+    * sudo service nginx restart
+    * sudo nginx -t
+    * tail -f /var/log/nginx/jdjy_access.log
+    * sudo service mysql restart
+    * sudo vi /etc/mysql/my.cnf
+    * mkdir -p /var/log/nginx
+    * ssh免密登录
+    * Django基础知识
+    * Pycharm基本操作
