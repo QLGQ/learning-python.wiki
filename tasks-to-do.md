@@ -23,3 +23,4 @@
     * Django基础知识
     * Pycharm基本操作
     * sudo supervisorctl start enoc-uwsgi
+    * sudo mysql -uroot -p enoc < enoc.sql
