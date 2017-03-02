@@ -185,7 +185,8 @@ Netstat命令用于显示各种网络相关信息，如网络连接，路由表�
 另一个是Active UNIX domain sockets，称为有源Unix域套接口(和网络套接字一样，但是只能用于本机通信，性能可以提高一倍)。
 Proto显示连接使用的协议,RefCnt表示连接到本套接口上的进程号,Types显示套接口的类型,State显示套接口当前的状态,Path表示连接到套接口的其它进程使用的路径名。  
 
-实例如下：  
+实例如下：   
+``` 
 Active Internet connections (w/o servers)
 Proto Recv-Q Send-Q Local Address Foreign Address State
 tcp 0 2 210.34.6.89:telnet 210.34.6.96:2873 ESTABLISHED
@@ -200,3 +201,4 @@ unix 1 [ ] STREAM CONNECTED 16178 @000000dd
 unix 1 [ ] STREAM CONNECTED 16176 @000000dc
 unix 9 [ ] DGRAM 5292 /dev/log
 unix 1 [ ] STREAM CONNECTED 16182 @000000df
+```
