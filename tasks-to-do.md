@@ -22,3 +22,4 @@
     * ssh免密登录
     * Django基础知识
     * Pycharm基本操作
+    * sudo supervisorctl start enoc-uwsgi
