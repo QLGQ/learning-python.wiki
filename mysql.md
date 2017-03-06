@@ -26,5 +26,22 @@ mysql -h 192.168.1.230 -u root -p  cabbage
 
 > 1～4是对数据库的操作，5～8是对数据表的操作，9~12是对数据表的数据操作，13~15是对数据表的字段操作。  
 
+## mysql导入导出sql文件
+### 导出数据库
+导出数据库用mysqldump命令（注意mysql的安装路径，即此命令的路径）：  
+1. 导出数据和表结构：  
+    mysqldump -u用户名 -p密码 数据库名 > 数据库名.sql
+2. 只导出表结构：  
+    mysqldump -u用户名 -p密码 -d 数据库名 > 数据库名.sql
+
+### 导入数据库
+1. 首先创建空数据库：`mysql> create database abc;`
+2. 导入数据库  
+    * 方法一：  
+        * 选择数据库：`mysql> use abc;`
+        * 设置数据库编码：`mysql> set names utf8;`
+        * 导入数据（注意sql文件的路径）：`mysql> source /home/abc/abc.sql;`
+    * 方法二：`mysql -u用户名 -p密码 数据库名 < 数据库名.sql`
+
 ### Reference
 [MySQL入门教程](http://www.cnblogs.com/mr-wid/archive/2013/05/09/3068229.html#d7)
