@@ -31,6 +31,7 @@ mysql -h 192.168.1.230 -u root -p  cabbage
 导出数据库用mysqldump命令（注意mysql的安装路径，即此命令的路径）：  
 1. 导出数据和表结构：  
     mysqldump -u用户名 -p密码 数据库名 > 数据库名.sql
+
 2. 只导出表结构：  
     mysqldump -u用户名 -p密码 -d 数据库名 > 数据库名.sql
 
