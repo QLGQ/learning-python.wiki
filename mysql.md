@@ -44,5 +44,5 @@ mysql -h 192.168.1.230 -u root -p  cabbage
     * 方法二：`mysql -u用户名 -p密码 数据库名 < 数据库名.sql`
 
 ### Reference
-[MySQL入门教程](http://www.cnblogs.com/mr-wid/archive/2013/05/09/3068229.html#d7)
+[MySQL入门教程](http://www.cnblogs.com/mr-wid/archive/2013/05/09/3068229.html#d7)  
 [mysql导入导出sql文件](http://www.cnblogs.com/yuwensong/p/3955834.html)
