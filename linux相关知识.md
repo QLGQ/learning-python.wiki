@@ -1,3 +1,6 @@
+## Reference
+[linux常用命令](http://www.cnblogs.com/laov/p/3541414.html)
+
 ## grep命令操作
 
 ### 作用
