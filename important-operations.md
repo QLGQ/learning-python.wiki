@@ -50,3 +50,6 @@ sudo nginx  -s stop
 
 10. 查看当前终端机下某进程的状态：  
 ps -aux | grep uwsgi
+
+11. windows远程访问linux系统桌面：  
+首先在windows端打开远程桌面工具，在运行中输入mstsc快速打开，然后输入远程桌面linux服务器的IP地址，接着输入linux操作系统用户名，root用户的密码，确定后即可远程访问了。
