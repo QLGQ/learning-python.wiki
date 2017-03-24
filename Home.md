@@ -1,4 +1,4 @@
-Welcom to learning-python Wiki.
+Welcome to learning-python Wiki.
 
 ## Introduction
 本文档主要是Python学习过程中的相关笔记
