@@ -31,7 +31,7 @@ sudo nginx  -s stop
 8. 安装python： 
     * 下载源代码  
     * 在终端输入解压命令：`$tar -zxvf Python-3.5.2.tgz`  
-    * 切换到解压的目录：cd Python*
+    * 切换到解压的目录：cd Python
     * 安装：  
         * $ ./configure
         * $ make
