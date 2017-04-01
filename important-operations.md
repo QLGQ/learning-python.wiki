@@ -35,7 +35,7 @@ sudo nginx  -s stop
     * 安装：  
         * $ ./configure
         * $ make
-        * $ make install
+        * $ sudo make install
     * 测试：在命令行输入python3.5.2，出现解释器即表示已经正确安装
 
 9. 将运行结果输出为txt文档：  
