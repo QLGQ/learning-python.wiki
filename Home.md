@@ -17,7 +17,7 @@ Welcome to learning-python Wiki.
 * [Python_Regular_Expression](Python_Regular_Expression)
 * [Threads and Processes](Threads_and_Processes)
 * [Test](Test)
-* [SQLite](SQLite)
+* [SQLite1](SQLite1)
 * [os模块](os模块)
 * [sys模块](sys模块)
 
