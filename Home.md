@@ -13,6 +13,13 @@ Welcome to learning-python Wiki.
 * [Python-date and time](https://github.com/QLGQ/learning-python/wiki/python-date-and-time)
 * [Python-bugs and debugs](https://github.com/QLGQ/learning-python/wiki/bugs-&-debugs)
 * [Python-test](https://github.com/QLGQ/learning-python/wiki/test)
+* [Python_String](Python_String)
+* [Python_Regular_Expression](Python_Regular_Expression)
+* [Threads and Processes](Threads_and_Processes)
+* [Test](Test)
+* [SQLite](SQLite)
+* [os模块](os模块)
+* [sys模块](sys模块)
 
 ## Python进阶篇
 * [Core Python](core-python)
@@ -57,6 +64,41 @@ Welcome to learning-python Wiki.
 * [httplib](httplib)
 * [urlparse](urlparse)
 
+## Ansible
+* [Ansible](Ansible)
+* [Ansible_Modules](Ansible_Modules)
+* [Ansible_Grammar](Ansible_Grammar)
+* [Playbook](Playbook)
+* [Paramiko](Paramiko)
+* [Supervisor](Supervisor)
+* [Yaml](Yaml)
+* [SSH](SSH)
+
+## Django
+* [Django](Django)
+* [Django_Environment_Construction](Django_Environment_Construction)
+* [Django_Basic_Commands](Django_Basic_Commands)
+* [Django_Request_Response](Django_Request_Response)
+* [Django_Models](Django_Models)
+* [Django_Models2](Django_Models2)
+* [Django_Forms](Django_Forms)
+
+## Linux
+* [netstat](netstat)
+* [grep](grep)
+* [ps](ps)
+* [awk](awk)
+* [curl](curl)
+* [lsof](lsof)
+* [Configuration](Configuration)
+* [PORT](PORT)
+* [MySQL](MySQL)
+* [Database](Database)
+* [Common_Folders](Common_Folders)
+* [Common_Commands](Common_Commands)
+* [head and tail](head and tail)
+* [nginx](nginx)
+
 ## Git
 * [Git命令大全](git)
 
@@ -97,6 +139,17 @@ Welcome to learning-python Wiki.
 * [markdown](markdown)
 * [单点登陆](single-sign-on-based-on-saml)
 * [智能信息推拉技术](智能信息推拉（iipp）技术)
+
+## FAQ
+* [Django](Django_Problems)
+
+## Task
+* [To_Do](To_Do)
+* [To_Recite](To_Recite)
+* [To_Remember](To_Remember)
+
+## Others
+* [Important Abbreviation](Important_Abbreviation)
 
 ## Weekly Reports
 * [8.15~8.20](8.15~8.20)
