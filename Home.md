@@ -96,7 +96,7 @@ Welcome to learning-python Wiki.
 * [Database](Database)
 * [Common_Folders](Common_Folders)
 * [Common_Commands](Common_Commands)
-* [head and tail](head and tail)
+* [head_and_tail](head_and_tail)
 * [nginx](nginx)
 
 ## Git
