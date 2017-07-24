@@ -133,7 +133,7 @@ Welcome to learning-python Wiki.
 * [important operations](important operations)
 
 ## Job
-* [accounts and passwords](accounts and passwords)
+* [accounts_and_passwords](accounts_and_passwords)
 
 ## Others
 * [Okta](okta)
