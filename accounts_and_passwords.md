@@ -6,4 +6,4 @@
 | 邮箱 | wuqiang@longrise.com.cn | 20170721 |
 | 学道账号 | 身份证号码 | 888888 |
 | PM | wuqiang | 00e90 |
-| 蓝鲸智云 | longrise |
+| 蓝鲸智云 | wuqiang | longrise |
