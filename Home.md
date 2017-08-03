@@ -37,8 +37,8 @@ Welcome to learning-python Wiki.
 * [网络编程](network-programming)
 
 ## Python应用篇
-* [Making Recommendations](Making Recommendations)
-* [Discovering Groups](Discovering Groups)
+* [Making_Recommendations](Making Recommendations)
+* [Discovering_Groups](Discovering Groups)
 
 ## Python相关
 * [MySQL](mysql)
