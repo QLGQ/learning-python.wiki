@@ -1,5 +1,6 @@
 ## Reference
 [Flask基础教程](http://defshine.github.io/awesome-flask-todo/)
+[Flask教程](http://www.pythondoc.com/flask-mega-tutorial/helloworld.html)
 
 ## 虚拟环境
 安装 Flask 最便捷的方式是使用虚拟环境。虚拟环境是 Python 解释器的一个私有副本,在这个环境中你可以安装私有包,而且不会影响系统中安装的全局。 
