@@ -112,7 +112,7 @@ Welcome to learning-python Wiki.
 * [HTML段落](HTML段落)
 * [HTML样式](HTML样式)
 * [HTML_CSS](HTML_CSS)
-* [HTML常用标签]（HTML常用标签）
+* [HTML常用标签](HTML常用标签)
 
 ## Algorithm
 * [快速排序](快速排序)
