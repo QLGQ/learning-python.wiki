@@ -6,7 +6,7 @@ Supervisor是Python编写的，所以安装起来也很方便：
 * ubuntu系统：`sudo apt-get install supervisor`
 * pip安装：`sudo pip install supervisor`
 * 源码安装：
-    * 从官网下载安装包
+    * 从官网下载安装包(https://pypi.python.org/packages/7b/17/88adf8cb25f80e2bc0d18e094fcd7ab300632ea00b601cbbbb84c2419eae/supervisor-3.3.2.tar.gz)
     * `tar zxf supervisor-3.1.3.tar.gz`
     * `cd supervisor`
     * `python setup.py install`
