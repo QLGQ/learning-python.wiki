@@ -109,7 +109,7 @@ Welcome to learning-python Wiki.
 * [Network](Network)
 * [Tornado](Tornado)
 * [DOM](DOM)
-* [Flask](Flask)
+* [Flask1](Flask1)
 * [Python包和模块的导入](Python包和模块的导入)
 * [Practices](Practices)
 * [Openstack](Openstack)
