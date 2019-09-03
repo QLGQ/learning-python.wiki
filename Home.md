@@ -86,7 +86,7 @@ Welcome to learning-python Wiki.
 ## Linux
 * [Vim](Vim)
 * [Free](Free)
-* [database](database)
+* [Database1](Database1)
 * [Nginx](Nginx)
 * [linux](linux)
 * [Jenkins](Jenkins)
